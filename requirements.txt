@@ -1,0 +1,6 @@
+gymnasium[box2d]>=1.0
+matplotlib
+numpy
+torch>=2.0
+# only for ppo_baseline/
+stable-baselines3>=2.4
